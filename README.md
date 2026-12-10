@@ -27,6 +27,10 @@ Todo mês
 Só vão as lojas "loja" + número que existem no Destino do STD (nog, lace,
 Todas e cidades ficam de fora).
 
+Atualização
+- O Cotas se atualiza sozinho: ao abrir, procura versão nova no GitHub e usa na próxima
+  abertura. Só baixa; não envia nada. Sem internet, abre normalmente.
+
 O Windows pode avisar "O Windows protegeu o computador" na primeira vez, porque o
 programa não é assinado: clique em "Mais informações" e "Executar assim mesmo".
 ```
